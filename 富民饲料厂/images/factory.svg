@@ -1,0 +1,16 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F3F8F7"/>
+  <rect y="612" width="1200" height="288" fill="#D9E88B"/>
+  <rect x="122" y="328" width="308" height="292" rx="18" fill="#0E6C8F"/>
+  <rect x="442" y="248" width="360" height="372" rx="18" fill="#15627E"/>
+  <rect x="822" y="198" width="166" height="422" rx="18" fill="#169A84"/>
+  <rect x="862" y="120" width="82" height="120" rx="12" fill="#D8ECE8"/>
+  <rect x="166" y="372" width="64" height="64" rx="8" fill="#E8F5F3"/>
+  <rect x="258" y="372" width="64" height="64" rx="8" fill="#E8F5F3"/>
+  <rect x="490" y="298" width="80" height="80" rx="10" fill="#E8F5F3"/>
+  <rect x="602" y="298" width="80" height="80" rx="10" fill="#E8F5F3"/>
+  <rect x="490" y="522" width="192" height="98" rx="10" fill="#D9E88B"/>
+  <path d="M0 662C178 606 300 599 427 623C583 652 693 733 859 715C975 703 1089 645 1200 584V900H0V662Z" fill="#56B48F"/>
+  <path d="M0 724C162 685 288 690 378 710C535 743 682 805 878 780C1007 764 1117 715 1200 674V900H0V724Z" fill="#0C6987"/>
+  <circle cx="238" cy="188" r="58" fill="#CDE68A"/>
+</svg>
